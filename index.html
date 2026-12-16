@@ -40,6 +40,8 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .wrap{width:100%;max-width:680px;}
 h1{font-family:"Space Grotesk",sans-serif;font-size:1.5rem;margin:0 0 4px;}
+.support{background:var(--passage);border:1px solid var(--good);border-left:4px solid var(--good);border-radius:8px;padding:10px 14px;margin:0 0 16px;font-size:.92rem;line-height:1.5;color:var(--ink);}
+.support b{user-select:all;}
 .sub{color:var(--ink-soft);font-size:.92rem;margin:0 0 20px;line-height:1.5;}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;}
 .topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;gap:10px;flex-wrap:wrap;}
@@ -130,6 +132,7 @@ button.start-btn:disabled{opacity:.35;cursor:default;}
 <body>
 <div class="wrap">
   <h1>Quiz compréhension écrite</h1>
+  <div class="support">If you want to support me, please e-transfer to <b>heidichan912@gmail.com</b> 💛</div>
   <p class="sub">Chaque question reprend le texte, l'énoncé et les 4 options exactes de la capture d'écran d'origine.</p>
   <div class="card" id="card"></div>
   <div class="menu-wrap" id="menuWrap" hidden><button class="menu-btn" id="menuBtn" type="button">☰ Menu</button></div>
