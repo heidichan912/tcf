@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quiz compréhension écrite</title>
+<title>Quiz Compréhension Écrite</title>
 <meta name="claude:search" content="Quiz à choix multiples de compréhension écrite (style TCF Canada). Chaque question affiche un texte, l'énoncé et quatre options A/B/C/D, avec un niveau de A2 à C2. On choisit les niveaux et le nombre de questions, puis on voit la correction et le score.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,6 +42,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-
 h1{font-family:"Space Grotesk",sans-serif;font-size:1.5rem;margin:0 0 4px;}
 .support{background:var(--passage);border:1px solid var(--good);border-left:4px solid var(--good);border-radius:8px;padding:10px 14px;margin:0 0 16px;font-size:.92rem;line-height:1.5;color:var(--ink);}
 .support b{user-select:all;}
+.support-title{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.02rem;color:var(--good);margin:0 0 4px;}
 .sub{color:var(--ink-soft);font-size:.92rem;margin:0 0 20px;line-height:1.5;}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;}
 .topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;gap:10px;flex-wrap:wrap;}
@@ -131,8 +132,8 @@ button.start-btn:disabled{opacity:.35;cursor:default;}
 </head>
 <body>
 <div class="wrap">
-  <h1>Quiz compréhension écrite</h1>
-  <div class="support">If this quiz has helped you and you would like to support me so I can keep adding new exercises, you are warmly welcome to send an e-transfer to <b>heidichan912@gmail.com</b>. Thank you so much! 💛</div>
+  <h1>Quiz Compréhension Écrite</h1>
+  <div class="support"><div class="support-title">☕ Buy me a coffee</div>If this quiz has helped you and you would like to support me so I can keep adding new exercises, you are warmly welcome to send an e-transfer to <b>heidichan912@gmail.com</b>. Thank you so much! 💛</div>
   <p class="sub">Chaque question reprend le texte, l'énoncé et les 4 options exactes de la capture d'écran d'origine.</p>
   <div class="card" id="card"></div>
   <div class="menu-wrap" id="menuWrap" hidden><button class="menu-btn" id="menuBtn" type="button">☰ Menu</button></div>
